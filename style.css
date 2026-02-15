@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.pricing {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff;
+    color: #333;
+    width: 260px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 55px rgba(0,0,0,0.35);
+}
+
+.popular {
+    transform: scale(1.08);
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    color: #fff;
+}
+
+.plan {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+ul li {
+    margin: 10px 0;
+    padding-left: 22px;
+    position: relative;
+    color: #777;
+}
+
+.popular ul li {
+    color: #fff;
+}
+
+ul li::before {
+    content: "✖";
+    position: absolute;
+    left: 0;
+    color: #e74c3c;
+}
+
+ul li.yes {
+    color: #333;
+}
+
+.popular ul li.yes {
+    color: #fff;
+}
+
+ul li.yes::before {
+    content: "✔";
+    color: #2ecc71;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ff7e5f;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ff5a36;
+}
+
+.popular button {
+    background: #fff;
+    color: #ff7e5f;
+}
+
+.popular button:hover {
+    background: #f1f1f1;
+}
